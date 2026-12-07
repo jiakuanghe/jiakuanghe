@@ -116,3 +116,5 @@ I actively participate in open-source software development and have contributed 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jiakuanghe/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=flat-square&logo=github&logoColor=white)](https://jiakuanghe.github.io/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:jiakuangwork@gmail.com)
+
+**Email:** [jiakuangwork@gmail.com](mailto:jiakuangwork@gmail.com)
